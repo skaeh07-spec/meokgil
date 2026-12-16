@@ -1,0 +1,23 @@
+{
+  "name": "meokgil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "먹길 — 수묵화 퍼즐 게임",
+  "scripts": {
+    "ios": "npx cap sync ios && npx cap open ios",
+    "icons": "npx capacitor-assets generate --ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/status-bar": "8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.5.3",
+    "@capacitor/assets": "3.0.5"
+  },
+  "allowScripts": {
+    "sharp@0.32.6": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "appId": "com.dogeon.meokgil",
+  "appName": "먹길",
+  "webDir": "play",
+  "backgroundColor": "#eeebe3",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#eeebe3",
+    "scrollEnabled": false,
+    "preferredContentMode": "mobile"
+  }
+}

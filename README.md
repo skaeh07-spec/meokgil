@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/img/hero.jpg" width="100%" alt="Meokgil: three iPhone screens of the game next to its logo"></p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6834088536"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" height="50" alt="Download on the App Store"></a>
+  <a href="https://apps.apple.com/app/id6834088536"><img src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white" height="50" alt="Download on the App Store"></a>
   &nbsp;&nbsp;
   <a href="https://skaeh07-spec.github.io/meokgil/play/"><img src="https://img.shields.io/badge/%E2%96%B6%20%20Play%20in%20your%20browser-232120?style=for-the-badge" height="50" alt="Play in your browser"></a>
 </p>

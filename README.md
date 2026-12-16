@@ -75,29 +75,21 @@ Hats, robes, footprints, lanterns, music and six companion pets that follow the 
 ## How it's built
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph WEB["play/index.html · one file, no build step"]
-    direction TB
-    UI["UI, saves, Korean/English"]
-    ENG["Puzzle engine<br/>tiles · heights · turntables · leaves · bales"]
-    SOL["Solver<br/>breadth-first search over game states"]
-    GEN["Endless generator<br/>seeded, checked by the solver"]
-    REN["Renderer<br/>Three.js · ink-wash shader · ink outlines"]
-    AUD["Audio<br/>Web Audio synthesis + seasonal music"]
-    UI --> ENG
-    ENG --> SOL
-    GEN --> SOL
-    ENG --> REN
-    ENG --> AUD
+    UI["UI · saves · Korean / English"] --> ENG["Puzzle engine<br/>tiles · heights · turntables · leaves · bales"]
+    ENG --> REN["Renderer<br/>Three.js · ink-wash shader · ink outlines"]
+    ENG --> SOL["Solver<br/>breadth-first search over game states"]
+    ENG --> AUD["Audio<br/>Web Audio synthesis · seasonal music"]
+    GEN["Endless generator<br/>seeded boards"] --> SOL
   end
   subgraph IOS["ios/ · Capacitor 8"]
-    direction TB
     WV["WKWebView app shell<br/>haptics · status bar · safe areas"]
-    GC["GameCenterPlugin (Swift)<br/>GameKit leaderboard"]
+    GC["GameCenterPlugin · Swift<br/>GameKit leaderboard"]
     WID["MeokgilWidget<br/>SwiftUI · WidgetKit"]
   end
-  UI -- "bundled by cap sync" --> WV
-  UI -- "signIn / submitScore / showLeaderboard" --> GC
+  WEB -- "npx cap sync" --> WV
+  UI -- "signIn · submitScore · showLeaderboard" --> GC
 ```
 
 ### Ink wash in WebGL
